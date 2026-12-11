@@ -156,7 +156,7 @@ h1 {
 <body>
 
 <div class="container">
-    <h1>Earn Master</h1>
+    <h1>Ik Earning Money BD</h1>
     <a href="https://www.youtube.com/@ImranKhanbargunaBDOfficial1" target="_blank" class="developer">Onlie Help 360</a>
 
     <div class="stats">
